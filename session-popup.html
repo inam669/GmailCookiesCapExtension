@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gmail Session Data</title>
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    .session-container {
+      padding: 20px;
+      max-width: 800px;
+      font-family: 'Courier New', monospace;
+      font-size: 12px;
+      background: #1e1e1e;
+      color: #d4d4d4;
+      border-radius: 8px;
+      margin: 10px;
+    }
+
+    .session-json {
+      background: #1e1e1e;
+      border: 1px solid #3e3e3e;
+      border-radius: 4px;
+      padding: 15px;
+      white-space: pre-wrap;
+      word-wrap: break-word;
+      max-height: 600px;
+      overflow-y: auto;
+      line-height: 1.4;
+    }
+
+    .session-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 15px;
+      padding-bottom: 10px;
+      border-bottom: 1px solid #3e3e3e;
+    }
+
+    .session-title {
+      font-size: 16px;
+      font-weight: bold;
+      color: #4CAF50;
+    }
+
+    .copy-btn {
+      background: #4CAF50;
+      color: white;
+      border: none;
+      padding: 8px 16px;
+      border-radius: 4px;
+      cursor: pointer;
+      font-size: 12px;
+    }
+
+    .copy-btn:hover {
+      background: #45a049;
+    }
+
+    .no-data {
+      text-align: center;
+      color: #888;
+      padding: 40px;
+      font-style: italic;
+    }
+
+    .json-key {
+      color: #9cdcfe;
+    }
+
+    .json-string {
+      color: #ce9178;
+    }
+
+    .json-number {
+      color: #b5cea8;
+    }
+
+    .json-boolean {
+      color: #569cd6;
+    }
+  </style>
+</head>
+<body>
+  <div class="session-container">
+    <div class="session-header">
+      <span class="session-title">Gmail Session Data</span>
+      <button id="copyBtn" class="copy-btn">Copy JSON</button>
+    </div>
+    <div id="sessionContent" class="session-json">
+      <div class="no-data">No session data captured yet. Visit Gmail and make some requests.</div>
+    </div>
+  </div>
+
+  <script src="session-popup.js"></script>
+</body>
+</html>

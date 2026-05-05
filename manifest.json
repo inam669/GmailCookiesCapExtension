@@ -1,0 +1,29 @@
+{
+  "manifest_version": 3,
+  "name": "Network Request Capture",
+  "version": "1.0.0",
+"key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA0DJE9UcQAbJkZVFXzgG7YMd4R18d0b4TV91ecVNC/IdB3jvA1XnMAf8/nLTNVY6+Q0G6m7ZAwkyrxdEC4azX9arjPvFxTd8y5TYtpNR+7WnDMQsH6pfdWfQtnasADEh46hSJY87T3lAXNxzjPWYWHH0iuMVjXkxpuLmaonZXMSTeDOQhuaKWWIXjwZTWekwN8z6BWoFmWAEG9H8pbv0RLMrJJRWh9h79yvSlHzS5Kf0Pw3ZtqaAYGfv0CpWXQ5wBNunGYpI3JydHE36XLcFLltQZ835m65I8icGT0yPyEU0demCnLMojmXKTKS1urc+J6G1J5WH1YwSvKgrhXLTEYQIDAQAB",
+  "description": "Capture and monitor all network requests",
+  "permissions": [
+    "webRequest",
+    "storage",
+    "tabs",
+    "scripting",
+    "cookies"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Network Request Capture"
+  },
+  "icons": {
+    "16": "images/icon16.svg",
+    "48": "images/icon48.svg",
+    "128": "images/icon128.svg"
+  }
+}
